@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: system-ui, sans-serif;
+}
+
+/* Phone container */
+.phone {
+  width: 360px;
+  background: #f2f2f2;
+  padding: 18px;
+  border-radius: 14px;
+}
+
+/* Top dots */
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: #d6d6d6;
+  border-radius: 50%;
+}
+
+/* Lines */
+.line {
+  background: #dcdcdc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.line.big {
+  height: 18px;
+  width: 70%;
+}
+
+.line.small {
+  height: 14px;
+  width: 50%;
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.box {
+  background: #dcdcdc;
+  height: 110px;
+  border-radius: 12px;
+}
+
+.box.tall {
+  height: 170px;
+}
